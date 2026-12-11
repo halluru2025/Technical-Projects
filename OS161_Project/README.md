@@ -18,3 +18,7 @@ Extended the OS/161 educational operating system by implementing kernel function
 ## Technologies
 
 C, OS/161, MIPS, GDB, Git
+
+## Note
+
+Source code is not publicly available due to university course restrictions. This repository serves as an overview of the project's functionality and technical contributions.
