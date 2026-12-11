@@ -22,3 +22,7 @@ C, OS/161, MIPS, GDB, Git
 ## Note
 
 Source code is not publicly available due to university course restrictions. This repository serves as an overview of the project's functionality and technical contributions.
+
+First screenshot: Kernel initialization and memory setup.
+Second screenshot: Kernel allocation and synchronization tests.
+Third screenshot: Successful forktest and matmult execution.
