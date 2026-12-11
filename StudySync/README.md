@@ -6,3 +6,7 @@ frontend state management and dynamic UI rendering. It proves that my review sub
 
 Third screenshot shows: Main Dashboard & Search Interface
 the core landing page and discovery engine of our web app. It shows frontend UI design, a functional search input, filter dropdowns, and dynamic course cards that present key metrics like difficulty ratings and weekly workloads at a glance.
+
+## Note
+
+Source code is not publicly available due to university course restrictions. This repository serves as an overview of the project's functionality and technical contributions.
