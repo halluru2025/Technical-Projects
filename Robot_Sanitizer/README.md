@@ -13,8 +13,8 @@ Designed and programmed an autonomous floor-sanitizing robot using the LEGO Robo
 | Image | Description |
 |---|---|
 | ![Side View](Side-view.png) | Side view of the robot |
-| ![Back View](.png) | Back view of the robot |
-| ![Controller and Top View](image3.png) | Controller and overhead view |
+| ![Back View](Back-view.png) | Back view of the robot |
+| ![Controller and Top View](Controller-top-view.png) | Controller and overhead view |
 
 
 ## Demonstrations
