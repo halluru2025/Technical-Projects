@@ -12,8 +12,8 @@ Designed and programmed an autonomous floor-sanitizing robot using the LEGO Robo
 
 | Video | Description |
 |---|---|
-| [Manual Mode](Technical-Projects/Robot_Sanitizer/Manual-mode.mp4) | Demonstration of the robot operating in manual mode. |
-| [Project Video](./Robot_Sanitizer/Video%20Project.mp4) | Video presentation of the completed project. |
+| [Manual Mode](Manual-mode.mp4) | Demonstration of the robot operating in manual mode. |
+| [Automatic Mode](Video%20Project.mp4) | Demonstration of the robot operating in automatic mode. |
 
 ## Technologies & Tools
 
