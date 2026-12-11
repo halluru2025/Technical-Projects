@@ -8,6 +8,15 @@
 
 Designed and programmed an autonomous floor-sanitizing robot using the LEGO Robot Inventor kit. The project explored robotics, autonomous movement, and programmable control.
 
+## Project Gallery
+
+| Image | Description |
+|---|---|
+| ![Side View](Side-view.png) | Side view of the robot |
+| ![Back View](.png) | Back view of the robot |
+| ![Controller and Top View](image3.png) | Controller and overhead view |
+
+
 ## Demonstrations
 
 | Video | Description |
