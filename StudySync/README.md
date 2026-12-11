@@ -32,4 +32,4 @@ Developed a web application that helps UBC students explore courses and understa
 
 ## Note
 
-Source code is not publicly available due to university course restrictions. This repository serves as an overview of the project's functionality and technical contributions.
+Source code can't be publicly shown due to university course restrictions.
