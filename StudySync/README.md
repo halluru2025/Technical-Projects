@@ -20,7 +20,7 @@ Developed a web application that helps UBC students explore courses and understa
 |---|---|
 | ![Course Detail View](course_detail_view.png) | **Course Detail & Review Form:** Course metrics and interactive student feedback submission. |
 | ![Review Submission](real_time_data_updates.png) | **State Management:** Dynamic review updates and real-time UI rendering after submission. |
-| ![Main Dashboard](searc_interface.png) | **Main Dashboard:** Course search, filtering, and overview cards displaying key course metrics. |
+| ![Main Dashboard](search_interface.png) | **Main Dashboard:** Course search, filtering, and overview cards displaying key course metrics. |
 
 ## Technologies
 
